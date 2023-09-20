@@ -101,3 +101,33 @@ Circuito Integrado NOT (CI NOT):
 Función: Un CI NOT (compuerta NOT) toma una señal de entrada y produce una señal de salida que es la inversa de la señal de entrada. Es decir, si la entrada es "1", la salida será "0", y si la entrada es "0", la salida será "1".
 Símbolo: El símbolo para una compuerta NOT suele ser un triángulo con una única entrada en la parte izquierda y una única salida en la parte derecha del triángulo.
 Ejemplo: Si se tiene una compuerta NOT con una entrada A, la salida será "1" si A es "0", y la salida será "0" si A es "1".
+
+        #SESION 7
+
+Solo hubo repaso sobre la tablas de verdad de AND,NOT Y ON se hizo un ejercicio en la clase y despues dejo una tarea igual para entregar siempre tiene que ver con la tabla de verdad, circuitos y diagramas
+
+       #SESION 8
+
+Repaso general de la tarea de la anterior clase
+
+Lectura de los flyers de Github
+
+El componente 7485 permite introducir 4 dígitos
+
+Tarea para la próxima clase: Sumador de 4 bits (dígitos) en el Proton Board, con compuertas lógicas básicas
+
+       #SESION 9
+
+Se realizo un Kahoot con fines de hacer una evaluación al grupo
+
+        #SESION 10
+
+No hubo clase debido a que se enfermo el profesor Ismael
+
+        #SESION 11
+
+En clase, el profesor trajo 2 protoboards físicas para trabajar en grupo, se observaron y ambos LEDS prendieron.
+
+        #SESION 12
+
+Se presento el exámen correspondiente en Kahoot.
